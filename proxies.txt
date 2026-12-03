@@ -1,0 +1,1 @@
+# Aşağıya Proxyleri İp:port şeklinde yazın varsa şifreyide yazabilirsiniz
